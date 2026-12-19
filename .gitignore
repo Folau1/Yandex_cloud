@@ -1,0 +1,32 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash*.log
+*.log
+*.pem
+*.key
+*.pub
+*.pfx
+*.zip
+*.exe
+**/.ssh/
+id_rsa*
+id_ed25519*
+netology15
+key.json
+authorized_key.json
+sa-key.json
+.env
+.env.*
+.vscode/
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# .terraform.lock.hcl оставляем в репозитории.
+# Локальная памятка для работы в VS Code
+/START.md

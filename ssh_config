@@ -1,0 +1,6 @@
+Host *
+    User ubuntu
+    IdentityFile ~/.ssh/codex_netology_ed25519
+    IdentitiesOnly yes
+    ConnectTimeout 12
+    UserKnownHostsFile ~/.ssh/known_hosts_netology15
